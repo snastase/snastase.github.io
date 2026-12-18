@@ -9,7 +9,12 @@ redirect from:
 
 {% include base_path %}
 
-I'm currently teaching Neural and Cognitive Data Science (PSYC 499) and Computational Language Neuroscience (PSYC 599) at USC. 
+I'm currently teaching Natural and Artificial Intelligence (PSYC 250), Neural and Cognitive Data Science (PSYC 499), and Computational Language Neuroscience (PSYC 599) at USC. 
+
+## Natural and Artificial Intellgience [`website`](https://snastase.github.io/teaching/psyc250)<br><sup>PSYC 4250</sup>
+
+This course introduces core ideas in artificial intelligence (AI) as emerging from a dialogue between psychology, neuroscience, and computer science. The curriculum follows historical threads of primary research culminating in the current landscape of deep learning and AI. Particular emphasis is placed on the recurring dialectical tensions that have driven the field forward; for example, between nativism and empiricism, between abstraction and embodiment, between symbolic and connectionist architectures. The course includes a practical component where students build and interact with models in a series of hands-on problem sets. These exercises require minimal programming, instead focusing on interactive experiments with models and data.
+
 
 ## Neural and Cognitive Data Science [`website`](https://snastase.github.io/teaching/psyc499)<br><sup>PSYC 499</sup>
 
@@ -25,7 +30,7 @@ In the past, I've taught the Neuroscience Honors Seminar and Honors Thesis (NEUR
 
 ## Previous courses
 
-I was previously a lecturer at Princeton University teaching the graduate-level course "Cognitive Computational Neuroscience" (NEU 502B) and the 300-level undergraduate course "Mathematical Tools for Neuroscience" (NEU 314).
+I was previously a lecturer at Princeton University teaching the graduate-level course Cognitive Computational Neuroscience (NEU 502B) and the 300-level undergraduate course Mathematical Tools for Neuroscience (NEU 314).
 
 ## Cognitive Computational Neuroscience [`website`](http://snastase.github.io/teaching/neu502b)<br><sup>NEU 502B</sup>
 
