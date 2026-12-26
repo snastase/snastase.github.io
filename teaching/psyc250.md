@@ -32,7 +32,7 @@ This course introduces core ideas in artificial intelligence (AI) as emerging fr
 
 | Week   | Topic                     | Materials | Readings                 |
 | ------ | ------------------------- | --------- | --------------------------------- |
-| Week 1 | The Automation of Thought |           | Turing, 1950, *Mind* [PDF](https://github.com/snastase/psyc250/blob/main/readings/Turing_1950.pdf) |
+| Week 1 | The Automation of Thought |           | Turing, 1950, *Mind* [`PDF`](https://github.com/snastase/psyc250/blob/main/readings/Turing_1950.pdf) |
 | Week 2 | A Natural Science of Thought and Behavior |           |                                   |
 | Week 3 | Computations Immanent in the Nervous System |           |                                   |
 | Week 4 | Good Old-Fashioned AI |           |                                   |
@@ -59,6 +59,15 @@ This course was co-designed with Prof. Morteza Dehghani.
 Neuromatch computational neuroscience tutorials: [`Neuromatch`](https://compneuro.neuromatch.io/tutorials/intro.html)
 
 Neurohackademy summer school lecture archive: [`Neurohackademy`](https://neurohackademy.org/archive/)
+
+"Human and Artificial Intelligence" course notes by Stefano Anzelotti: [`PDF`](https://sccnlab.bc.edu/wp-content/uploads/sites/177/2024/09/HAI_courseNotes_public_2024_08.pdf)<br>
+— Anzelotti, S. (2024). *Human and Artificial Intelligence*.
+
+"Minds and Machines" MIT Open Learning Library course materials by Alex Byrne and Cosmo Grant: [`website`](https://openlearninglibrary.mit.edu/courses/course-v1:MITx+24.09x+3T2019/course/)<br>
+— Byrne, A., & Grant, C. (2019). *Minds and Machines* (24.09x). MIT Open Learning Library. 
+
+"Mind Design III" edited by John Haugeland, Carl F. Craver and Colin Klein: [`purchase`](https://mitpress.mit.edu/9780262546577/mind-design-iii/)<br>
+— Haugeland, J., Craver, C. F., & Klein, C. (Eds.). (2023). *Mind Design III: Philosophy, Psychology, and Artificial Intelligence*. MIT Press.
 
 "Parallel Distributed Processing" (PDP) book chapters available at Jay McClelland's website: [`website`](https://stanford.edu/~jlmcc/papers/PDP/)<br>
 — Rumelhart, D. E., McClelland, J. L., & the PDP Research Group. (1986). *Parallel Distributed Processing: Explorations in the Microstructure of Cognition, Volume 1: Foundations*. MIT Press.
